@@ -50,3 +50,6 @@ updates:
     ignore:
       - dependency-name: "@fluidframework*"
       - dependency-name: "fluid-framework"
+      # Stay on ESLint 9 while the shared Fluid ESLint config requires it.
+      - dependency-name: "eslint"
+        versions: [">=10"]
