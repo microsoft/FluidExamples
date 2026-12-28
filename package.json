@@ -17,7 +17,7 @@
     "node": ">=22"
   },
   "devDependencies": {
-    "syncpack": "^15.3.3"
+    "syncpack": "^15.3.5"
   },
   "scripts": {
     "fix-mismatches": "syncpack fix-mismatches --source */package.json",
