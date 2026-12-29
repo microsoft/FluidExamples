@@ -43,7 +43,7 @@
 		"react-dom": "^19.3.1",
 		"react-transition-state": "^2.4.0",
 		"unique-names-generator": "^4.7.1",
-		"uuid": "^14.0.0"
+		"uuid": "^14.0.3"
 	},
 	"devDependencies": {
 		"@fluidframework/azure-local-service": "^3.17.0",
